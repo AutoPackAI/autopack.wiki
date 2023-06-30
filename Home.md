@@ -32,6 +32,14 @@ The code referenced in the repository is directly cloned from GitHub. Before usi
 
 A comprehensive demonstration of AutoPack's capabilities can be found [here](https://github.com/erik-megarad/autopack-demo/). In under 100 lines of code, it enables an LLM to select its own tools from a repository containing over 100 tools and use them instantly. Please note that this demo repository is purely for demonstration purposes and is not intended for actual use.
 
+### Pack IDs
+
+Each pack in the AutoPack repository is identified by a fully qualified path based on its GitHub repository. This format ensures uniqueness, prevents namespace collisions, and allows for easy identification of the source code location. Importantly, it enables us to uniquely refer to a pack by its ID while keeping pack names themselves intuitive and understandable for an LLM.
+
+For example, the ID of a pack named web_search hosted in the GitHub repository erik-megarad/my_packs would be:
+
+`erik-megarad/my_packs/web_search`
+
 ### Fully Manual
 
 For maximum control, you can manually search for Packs in the [repository](https://autopack.ai/packs/search), install them, and handpick the desired tools for your agent.
