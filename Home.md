@@ -86,7 +86,7 @@ for pack in packs:
     pack.init_tool()
 
 agent_executor = initialize_agent(
-    [pack],
+    packs,
     llm,
     agent=AgentType.STRUCTURED_CHAT_ZERO_SHOT_REACT_DESCRIPTION
 )
