@@ -95,3 +95,22 @@ agent_executor = initialize_agent(
 ### Going Beyond
 
 There is a tool available for automatically installing Packs. Use it with extreme caution. Employ `install_pack(pack_id, force_dependencies)` to install a Pack and optionally install its dependencies as well.
+
+## Contributing
+
+We welcome contributions to the AutoPack ecosystem. Here are some ways you can help:
+
+- **Create or update documentation**: There is a ton of work that needs to be done to better document AutoPack. This is the best way to help the project at the moment.
+- **Create new tools!** Expand the AutoPack repository by developing and submitting your own tools. Share your ideas and
+  solutions with the AutoPack community.
+- **Submit GitHub repos**: If you come across GitHub repositories containing useful tools, submit them to
+  the [AutoPack repository](https://autopack.ai/submissions). We'll create Packs out of the tools in those repositories
+  by providing the necessary metadata.
+- **Try it out for yourself**: Test AutoPack in your projects and provide feedback. Share your experiences, report bugs,
+  and suggest improvements by opening issues on GitHub.
+- **Contribute code**: Help improve AutoPack by opening pull requests. You can choose to work on unresolved issues or
+  implement new features that you believe would enhance the functionality of the library. Please note that the AutoPack
+  library is intentionally designed to be compact and straightforward.
+
+We appreciate your contributions and look forward to your involvement in making AutoPack a vibrant and valuable resource
+for the autonomous AI community.
