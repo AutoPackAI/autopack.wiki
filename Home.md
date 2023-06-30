@@ -94,7 +94,7 @@ agent_executor = initialize_agent(
 
 ### Going Beyond
 
-There is a tool available for automatically installing Packs. Use it with extreme caution. Employ `install_pack(pack_id, force_dependencies)` to install a Pack and optionally install its dependencies as well.
+There is a method available for automatically installing Packs. Use it with extreme caution. Employ `install_pack(pack_id, force_dependencies)` to install a Pack and optionally install its dependencies as well.
 
 ## Contributing
 
