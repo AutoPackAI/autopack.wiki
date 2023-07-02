@@ -19,6 +19,7 @@ In the `autopack` Python library, a `Pack` represents an object containing metad
 - Get a Pack: `get_pack(pack_id)`
 - Get all installed Packs: `get_all_installed_packs()`
 - Install a Pack: `install_pack(pack_id)`
+- Select packs using an LLM: `select_packs(task_description, llm)`
 
 ## Safety and Security Notice
 
@@ -91,6 +92,29 @@ agent_executor = initialize_agent(
     agent=AgentType.STRUCTURED_CHAT_ZERO_SHOT_REACT_DESCRIPTION
 )
 ```
+
+### Using AI to select packs
+The function `select_packs` will take all of the tools available in the AutoPack repository and ask an LLM to select the right tools for the task given. It will return a list of Pack IDs. As an example,
+
+```python
+llm = ChatOpenAI(temperature=0, model_name="gpt-3.5-turbo-16k-0613")
+
+pack_ids = select_packs(task_description, llm)
+packs = try_get_packs(pack_ids)
+
+for pack in packs:
+    pack.init_tool()
+
+agent_executor = initialize_agent(
+    packs,
+    llm,
+    agent=AgentType.STRUCTURED_CHAT_ZERO_SHOT_REACT_DESCRIPTION,
+    verbose=True,
+)
+
+agent_executor.run(task_description)
+```
+
 
 ### Going Beyond
 
